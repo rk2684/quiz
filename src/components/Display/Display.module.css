@@ -3,5 +3,7 @@
   font-weight: bold;
   text-align: center;
   padding: 50px;
-  border: 1px solid #000;
+  background-color: #fff;
+  color: #4d5156;
+  border-radius: 8px;
 }
